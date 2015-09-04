@@ -1,3 +1,5 @@
+**note**: the description of the process at this page are probably outdated - contact us, if you plan to extend the domain model (and we'll update the instructions ;) )
+
 If you would like to implement modifications (incl. additions) of the [[domain model|domain-model]] in the [backend](https://github.com/dswarm/dswarm), you first need to identify, which parts are affected from these changes, i.e., e.g. whether they are located in the [model](https://github.com/dswarm/dswarm/tree/builds/unstable/persistence/src/main/java/org/dswarm/persistence/model) package (which is valid for the majority) or somewhere else. If the entities are located or should be located in the model package, then you need to create a POJO class for them or modify an existing one. 
 
 ### POJO Classes
