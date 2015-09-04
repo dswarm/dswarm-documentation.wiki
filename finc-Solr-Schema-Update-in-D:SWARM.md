@@ -17,7 +17,7 @@
 3. re-create the builtin schemata
   1. enable the test at (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/java/org/dswarm/converter/schema/test/BuildInitInternalSchemaScriptTest.java#L70))
 
-            org.dswarm.converter.schema.test.BuildInitInternalSchemaScriptTest#buildScript()
+          org.dswarm.converter.schema.test.BuildInitInternalSchemaScriptTest#buildScript()
   2. run this test in debug mode (!) and set a breakpoint at the last line of this test method (i.e. `CmdUtil.runCommand(sb.toString(), output);` (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/java/org/dswarm/converter/schema/test/BuildInitInternalSchemaScriptTest.java#L134)); because the file writing in this test seems to be broken right now)
     1. note: test execution may take a while (so don't worry)
     2. when the test interrupts at the describe breakpoint, then stop this test (this will save the state in the metadata repository)
@@ -32,34 +32,22 @@
 ### Update Solr XML DataSource Config for finc Solr Schema
 
 1. run the unit test at 
-
-    org.dswarm.converter.schema.test.SolrXMLDataSourceConfigGeneratorTest#testSolrXMLDataSourceConfigGenerator()
-
-
-        this test will fail, if the schema has changed (in a diff view, you should also be able to see the differences), i.e.
-
-            copy the content from the actual processing result to
+                 org.dswarm.converter.schema.test.SolrXMLDataSourceConfigGeneratorTest#testSolrXMLDataSourceConfigGenerator()
+  1. this test will fail, if the schema has changed (in a diff view, you should also be able to see the differences), i.e.
+    1. copy the content from the actual processing result to
 
             [D:SWARM backend repository home dir]/converter/src/test/resources/expected-data-config.xml
+      1. therefore, you need to run the test in debug mode (warning) and set a breakpoint at line 85 (`Assert.assertNotNull(actualDataConfig);`)
+      2. when the test interrupts at the describe breakpoint, then copy the content from the actualDataConfig variable into the described file (from above; for readability purpose it's recommend to re-format this file afterwards (e.g. with help of your IDE or editor)) and stop this test run afterwards
+    2. run the test again (not in debug mode now; now it should succeed)
+2. repeat the steps from 1. for following test as well
 
+ org.dswarm.converter.schema.test.SolrXMLDataSourceConfigGeneratorTest#testSolrXMLDataSourceConfigGenerator2()
+  1. note: the file for the expected result is located at (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/resources/expected-data-config2.xml))
 
-                therefore, you need to run the test in debug mode (warning) and set a breakpoint at line 85 ("Assert.assertNotNull(actualDataConfig);")
-                when the test interrupts at the describe breakpoint, then copy the content from the actualDataConfig variable into the described file (from above; for readability purpose it's recommend to re-format this file afterwards (e.g. with help of your IDE or editor)) and stop this test run afterwards
-            run the test again (not in debug mode now; now it should succeed)
+          [D:SWARM backend repository home dir]/converter/src/test/resources/expected-data-config2.xml
+3. commit both (changed) expected test result files
 
-    repeat the steps from 1. for following test as well
-
-    org.dswarm.converter.schema.test.SolrXMLDataSourceConfigGeneratorTest#testSolrXMLDataSourceConfigGenerator2()
-
-
-        note: the file for the expected result is located at
-
-        [D:SWARM backend repository home dir]/converter/src/test/resources/expected-data-config2.xml
-
-
-    commit both (changed) expected test result files
-
-
-note: the Solr XML DataSource Config file that should be utilised in your finc Solr configuration should be
-
-[D:SWARM backend repository home dir]/converter/src/test/resources/expected-data-config2.xml
+**note**: the Solr XML DataSource Config file that should be utilised in your finc Solr configuration should be (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/resources/expected-data-config2.xml))
+    
+    [D:SWARM backend repository home dir]/converter/src/test/resources/expected-data-config2.xml
