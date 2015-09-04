@@ -2,26 +2,26 @@
 
 ### Update D:SWARM finc Solr schema
 
-1. copy the new finc Solr schema into 
+1. copy the new finc Solr schema into (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/resources/finc-solr-schema.xml))
 
         [D:SWARM backend repository home dir]/converter/src/test/resources/finc-solr-schema.xml
 
-2. run the unit test at
+2. run the unit test at (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/java/org/dswarm/converter/schema/test/SolrSchemaParserTest.java#L49))
     
         org.dswarm.converter.schema.test.SolrSchemaParserTest#testFincSolrSchemaCreation()
   1. this test will fail, if the schema has changed (in a diff view, you should also be able to see the differences between the attribute paths of the old schema and the new schema), i.e.
-    1. copy the content from the actual processing result to 
+    1. copy the content from the actual processing result to (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/resources/finc-solr-schema_-_attribute_paths.txt))
 
             [D:SWARM backend repository home dir]/converter/src/test/resources/finc-solr-schema_-_attribute_paths.txt
     2. run the test again (now it should succeed)
 3. re-create the builtin schemata
-  1. enable the test at 
+  1. enable the test at (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/java/org/dswarm/converter/schema/test/BuildInitInternalSchemaScriptTest.java#L70))
 
             org.dswarm.converter.schema.test.BuildInitInternalSchemaScriptTest#buildScript()
-  2. run this test in debug mode (!) and set a breakpoint at the last line of this test method (i.e. `CmdUtil.runCommand(sb.toString(), output);`; because the file writing in this test seems to be broken right now)
+  2. run this test in debug mode (!) and set a breakpoint at the last line of this test method (i.e. `CmdUtil.runCommand(sb.toString(), output);` (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/java/org/dswarm/converter/schema/test/BuildInitInternalSchemaScriptTest.java#L134)); because the file writing in this test seems to be broken right now)
     1. note: test execution may take a while (so don't worry)
     2. when the test interrupts at the describe breakpoint, then stop this test (this will save the state in the metadata repository)
-    3. dump the metadata repository state into the init metadata repository script with 
+    3. dump the metadata repository state into the [init metadata repository script](https://github.com/dswarm/dswarm/blob/builds/unstable/persistence/src/main/resources/init_internal_schema.sql) with 
 
             mysqldump -u[metadata repository user] -p[metadata repository user password] --no-create-info --no-create-db --skip-triggers --skip-create-options --skip-add-drop-table --skip-lock-tables --skip-add-locks -B [metadata repository database] > [D:SWARM backend repository home dir]/src/main/resources/init_internal_schema.sql
   3. commit the changes => I would recommend to do as following:
