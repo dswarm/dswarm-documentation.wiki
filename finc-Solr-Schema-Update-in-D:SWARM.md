@@ -31,16 +31,16 @@
 
 ### Update Solr XML DataSource Config for finc Solr Schema
 
-1. run the unit test at 
+1. run the unit test at (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/java/org/dswarm/converter/schema/test/SolrXMLDataSourceConfigGeneratorTest.java#L51))
                  org.dswarm.converter.schema.test.SolrXMLDataSourceConfigGeneratorTest#testSolrXMLDataSourceConfigGenerator()
   1. this test will fail, if the schema has changed (in a diff view, you should also be able to see the differences), i.e.
-    1. copy the content from the actual processing result to
+    1. copy the content from the actual processing result to (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/resources/expected-data-config.xml))
 
             [D:SWARM backend repository home dir]/converter/src/test/resources/expected-data-config.xml
-      1. therefore, you need to run the test in debug mode (warning) and set a breakpoint at line 85 (`Assert.assertNotNull(actualDataConfig);`)
-      2. when the test interrupts at the describe breakpoint, then copy the content from the actualDataConfig variable into the described file (from above; for readability purpose it's recommend to re-format this file afterwards (e.g. with help of your IDE or editor)) and stop this test run afterwards
+      1. therefore, you need to run the test in debug mode (!) and set a breakpoint at line 85 (`Assert.assertNotNull(actualDataConfig);`)
+      2. when the test interrupts at the describe breakpoint, then copy the content from the **actualDataConfig** variable into the described file (from above; for readability purpose it's recommend to re-format this file afterwards (e.g. with help of your IDE or editor)) and stop this test run afterwards
     2. run the test again (not in debug mode now; now it should succeed)
-2. repeat the steps from 1. for following test as well
+2. repeat the steps from 1. for following test as well (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/java/org/dswarm/converter/schema/test/SolrXMLDataSourceConfigGeneratorTest.java#L58))
 
  org.dswarm.converter.schema.test.SolrXMLDataSourceConfigGeneratorTest#testSolrXMLDataSourceConfigGenerator2()
   1. note: the file for the expected result is located at (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/resources/expected-data-config2.xml))
