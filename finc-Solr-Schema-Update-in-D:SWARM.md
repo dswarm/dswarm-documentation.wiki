@@ -1,4 +1,4 @@
-**note**: the following guide/script could also be simplified/generalized, if required/necessary. Currently, it describes how to update a concrete (already existing) inbuilt schema in d:swarm from a concrete, given [Solr schema](https://wiki.apache.org/solr/SchemaXml) (the [finc](https://finc.info/) Solr schema).
+**note**: the following guide/script could also be simplified/generalized, if required/necessary (feel free to drop as a line ;) ). Currently, it describes how to update a concrete (already existing) inbuilt schema in d:swarm from a concrete, given [Solr schema](https://wiki.apache.org/solr/SchemaXml) (the [finc](https://finc.info/) Solr schema).
 
 ### Update D:SWARM finc Solr schema
 
