@@ -51,6 +51,8 @@
     * [[Schema Serializations]]
     * [[MySQL Cheat Sheet]]
     * [[d:swarm Neo4j unmanaged extension|Neo4j extension]]
+    * [[Metadata Repository Migration|Data-Migration-between-Metadata-Repository-Version-Upgrade]]
+    * [[finc Solr Schema Update|finc-Solr-Schema-Update-in-D:SWARM]]
   * [[Implement Domain Model Modification]]
   * [[Metrics and Logs]]
 * Contributing
