@@ -32,7 +32,8 @@
 ### Update Solr XML DataSource Config for finc Solr Schema
 
 1. run the unit test at (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/java/org/dswarm/converter/schema/test/SolrXMLDataSourceConfigGeneratorTest.java#L51))
-                 org.dswarm.converter.schema.test.SolrXMLDataSourceConfigGeneratorTest#testSolrXMLDataSourceConfigGenerator()
+
+ `org.dswarm.converter.schema.test.SolrXMLDataSourceConfigGeneratorTest#testSolrXMLDataSourceConfigGenerator()`
   1. this test will fail, if the schema has changed (in a diff view, you should also be able to see the differences), i.e.
     1. copy the content from the actual processing result to (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/resources/expected-data-config.xml))
 
@@ -42,7 +43,7 @@
     2. run the test again (not in debug mode now; now it should succeed)
 2. repeat the steps from 1. for following test as well (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/java/org/dswarm/converter/schema/test/SolrXMLDataSourceConfigGeneratorTest.java#L58))
 
- org.dswarm.converter.schema.test.SolrXMLDataSourceConfigGeneratorTest#testSolrXMLDataSourceConfigGenerator2()
+ `org.dswarm.converter.schema.test.SolrXMLDataSourceConfigGeneratorTest#testSolrXMLDataSourceConfigGenerator2()`
   1. note: the file for the expected result is located at (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/resources/expected-data-config2.xml))
 
           [D:SWARM backend repository home dir]/converter/src/test/resources/expected-data-config2.xml
