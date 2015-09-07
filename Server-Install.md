@@ -411,7 +411,7 @@ Or provide the credentials and values you configured.
 Check `python reset-dbs.py --help` for additional information.
 
 ## Install Task Processing Unit (TPU)
-The Task Processing Unit (TPU) allows for batch-processing ingest, transform and export tasks. Refer to the [documentation in the TPU project](https://github.com/dswarm/task-processing-unit-for-dswarm).
+The Task Processing Unit (TPU) allows for processing larger amounts of data with mappings that were created via the d:swarm Back Office. Please have a look at the [TPU documentation](https://github.com/dswarm/task-processing-unit-for-dswarm) for further details on its usage and install instructions.
 
 ## Update the System
 

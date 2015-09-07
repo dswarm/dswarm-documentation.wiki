@@ -7,7 +7,7 @@ d:swarm is a **middle ware solution**. It forms the basis of all data management
 
 [[http://www.dswarm.org/wp-content/uploads/2015/04/dswarm-demo_2015-04-14.png]]
 
-Finally, d:swarm is an **ETL tool with a GUI intended for knowledge workers, e.g., system librarians**. Librarians do not need to write scripts, however can create complex transformations by Drag and Drop from a functions library and configuring them in the d:swarm Back Office. Following the concept of [community sharing](http://en.wikipedia.org/wiki/Sharing), transformations, mappings and almost any other entity in d:swarm that could be helpful to others is designed for **reuse**.
+Finally, d:swarm is an **ETL tool with a GUI intended for knowledge workers, e.g., system librarians**. Librarians do not need to write scripts, however can create complex [[transformations|Glossary#transformation]] by Drag and Drop from a [[functions|Glossary#function]] library and configuring them in the d:swarm Back Office. Following the concept of [community sharing](http://en.wikipedia.org/wiki/Sharing), transformations, [[mappings|Glossary#mapping]] and almost any other entity in d:swarm that could be helpful to others is designed for **reuse**.
 
 d:swarm is realized as a web application that runs in all modern web browsers. The current release of our web application is available at [http://demo.dswarm.org](http://demo.dswarm.org). If you want to participate in the tests, [drop us a note](mailto:team@dswarm.org), and we will gladly add you to the group of testers. We are looking forward to your feedback, your ideas, your opinions and your contributions at our [mailing list](https://groups.google.com/forum/#!forum/dswarm) or [issue tracker](https://jira.slub-dresden.de).
 
@@ -27,10 +27,9 @@ With d:swarm in its current state you can ...
  * transform data
  * export data in [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework) or XML (e.g., for feeding [Solr](http://lucene.apache.org/solr/) indices).
 
-<!--- source code for image currently stored by jan => graphic should be updated: "schema mapping" + "transform" should be merged into "mapping + transform" -->
-[[img/dswarm-workflow-abstract.png]]
+[[img/dswarm-workflow.png]]
 
-Configuring data resources, creating mappings to target schemata and exporting the transformation result can be done with the [d:swarm Back Office](http://demo.dswarm.org) web application. See our [user guide](https://github.com/dswarm/dswarm-documentation/wiki/Overview) for a brief manual of how to utilise the d:swarm Back Office. Example data sets (i.e. small data sets) can directly be processed within the Back Office.
+Configuring data resources, creating mappings to target schemata and exporting the transformation result can be done with the [d:swarm Back Office](http://demo.dswarm.org) web application. See our [[user guide|Overview]] for a brief manual of how to utilise the d:swarm Back Office. Example data sets (i.e. small data sets) can directly be processed within the Back Office.
 
 Besides you can ...
   * explore the [[graph data model|Glossary#graph-data-model]] of your imported and transformed data
@@ -39,11 +38,11 @@ Batch-processing large amounts of data can be done with the *[Task Processing Un
 
 ### d:swarm *Streaming* Variant
 
-The d:swarm *Streaming* variant offers fast processing of large amounts of data and is applicable for many scenarios. You can already utilise it today. The *Streaming* variant simply processes the source data into our generic data format when processing the transformations and directly outputs the transformation result (as XML (RDF will be added on demand)). Unlike in the *Data Hub* variant this processing variant do not support versioning/archiving (i.e. the data hub is not involved in this processing). See how [[SLUB Dresden employs d:swarm | D:SWARM Use Case at SLUB Dresden]] for transforming and integrating bibliographic data sources.
+The d:swarm *Streaming* variant offers fast processing of large amounts of data and is applicable for many scenarios. You can already utilise it today. The *Streaming* variant simply processes the source data into our generic data format when processing the transformations and directly outputs the transformation result (as XML ([RDF will be added on demand](https://jira.slub-dresden.de/browse/DD-1192))). Unlike in the *Data Hub* variant this processing variant do not support versioning/archiving (i.e. the [[data hub|Glossary#data-hub]] is not involved in this processing). See how [[SLUB Dresden employs d:swarm | D:SWARM Use Case at SLUB Dresden]] for transforming and integrating bibliographic data sources.
 
 ### d:swarm *Data Hub* Variant
 
-The *Data Hub* variant intends to store all data (versioned) in a generic data format (incl. provenance etc.) in the data hub. Archiving and versioning of data is only possible with this processing variant. It is also the basis for [[upcoming functionality | Outlook]] such as deduplication, FRBR-ization and other data quality improvements. Currently, the *Data Hub* variant tackles some scalability issues (see [this blog post](http://www.slub-dresden.de/blog-post-on-challenges-property-graph-handling)). That's why, we do not recommend to utilise it right now for large amounts of data.
+The *Data Hub* variant intends to store all data (versioned) in a [[generic data format|Graph-Data-Model]] (incl. provenance etc.) in the data hub. Archiving and versioning of data is only possible with this processing variant. It is also the basis for [[upcoming functionality | Outlook]] such as deduplication, FRBR-ization and other data quality improvements. Currently, the *Data Hub* variant tackles some scalability issues (see [this blog post](http://www.slub-dresden.de/blog-post-on-challenges-property-graph-handling)). That's why, we do not recommend to utilise it right now for large amounts of data.
 
 <!--- source code for image currently stored by jan -->
 [[img/dswarm-usage-variants.png]]
