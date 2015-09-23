@@ -1,5 +1,5 @@
 [![dswarm_logo](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/dswarm_logo.png)](http://dswarm.org "d:swarm logo")
-[![dswarm_logo](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/architecture.png)](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/architecture.png "d:swarm logo")
+[![architecture](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/architecture.png)](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/architecture.png "d:swarm architecture")
 
 ## Introduction
 [d:swarm](http://dswarm.org) is a **data management platform** that can be used for the lossless transformation of data from heterogeneous sources into a flexible ([elastic](http://en.wikipedia.org/wiki/Elasticity_%28data_store%29)) data model. This data model can serve as a single source for providing  [Linked Open Data](http://en.wikipedia.org/wiki/Linked_data) (LOD).
