@@ -3,7 +3,7 @@
 ## Introduction
 [d:swarm](http://dswarm.org) is a **data management platform** that can be used for the lossless transformation of data from heterogeneous sources into a flexible ([elastic](http://en.wikipedia.org/wiki/Elasticity_%28data_store%29)) data model. This data model can serve as a single source for providing  [Linked Open Data](http://en.wikipedia.org/wiki/Linked_data) (LOD).
 
-d:swarm is a **middle ware solution**. It forms the basis of all data management processes in a library or any other (cultural) institution dedicated to the handling of data and metadata.  Structurally, d:swarm goes in between **existing data management systems** (e.g. Integrated Library Systems) and **existing front end applications** (e.g. the library catalogue or discovery system).
+d:swarm is a **middle ware solution**. It forms the basis of all data management processes in a library or any other (cultural) institution dedicated to the handling of data and metadata. Structurally, d:swarm goes in between **existing data management systems** (e.g. Integrated Library Systems) and **existing front end applications** (e.g. the library catalogue or discovery system).
 
 [[http://www.dswarm.org/wp-content/uploads/2015/04/dswarm-demo_2015-04-14.png]]
 
@@ -42,7 +42,7 @@ The d:swarm *Streaming* variant offers fast processing of large amounts of data 
 
 ### d:swarm *Data Hub* Variant
 
-The *Data Hub* variant intends to store all data (versioned) in a [[generic data format|Graph-Data-Model]] (incl. provenance etc.) in the data hub. Archiving and versioning of data is only possible with this processing variant. It is also the basis for [[upcoming functionality | Outlook]] such as deduplication, FRBR-ization and other data quality improvements. Currently, the *Data Hub* variant tackles some scalability issues (see [this blog post](http://www.slub-dresden.de/blog-post-on-challenges-property-graph-handling)). That's why, we do not recommend to utilise it right now for large amounts of data.
+The *Data Hub* variant intends to store all data (versioned) in a [[generic data format|Graph-Data-Model]] (incl. provenance etc.) in the data hub. Archiving and versioning of data is only possible with this processing variant. It is also the basis for [[upcoming functionality | Outlook]] such as deduplication, FRBR-ization and other data quality improvements. Currently, the *Data Hub* variant tackles some scalability issues. That's why, we do not recommend to utilise it right now for large amounts of data.
 
 [[img/dswarm-usage-variants.png]]
 
