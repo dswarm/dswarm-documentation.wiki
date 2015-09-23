@@ -1,5 +1,4 @@
 [![dswarm_logo](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/dswarm_logo.png)](http://dswarm.org "d:swarm logo")
-[![architecture](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/architecture.png)](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/architecture.png "d:swarm architecture")
 
 ## Introduction
 [d:swarm](http://dswarm.org) is a **data management platform** that can be used for the lossless transformation of data from heterogeneous sources into a flexible ([elastic](http://en.wikipedia.org/wiki/Elasticity_%28data_store%29)) data model. This data model can serve as a single source for providing  [Linked Open Data](http://en.wikipedia.org/wiki/Linked_data) (LOD).
@@ -54,7 +53,7 @@ As shown below, the overall architecture consists of three major parts: the [Bac
  * a [[converter]] that encapsulates [Metafacture](https://github.com/culturegraph/metafacture-core) to transform data
  * and a [[persistence]] layer to access the [[metadata repository|Glossary#metadata-repository]] (currently a relational database; MySQL) and the [[data hub|Glossary#data-hub]] (currently a graph database; [Neo4j](http://www.neo4j.org)).
 
-[[img/architecture.png]]
+[![architecture](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/architecture.png)](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/architecture.png "d:swarm architecture")
 
 Knowledge workers, e.g., system librarians, usually interact with the [BackOffice web application](http://demo.dswarm.org) and may use the [[data hub browser|Graph-Exploration]] to inspect or visualize the data stored by d:swarm. Administrators or advanced knowledge workers may make use of the TPU to execute data processing tasks on larger amounts of data. Both parts (Back Office + TPU) communicate with the d:swarm backend via the its HTTP API. A documentation of this API is provided via [[Swagger|http://swagger.io/]]. Hence it can be simply explored via the [[Swagger UI|HTTP API Discovery]]. This is a very convenient way to discover and test the back end's functionality. 
 
