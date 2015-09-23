@@ -35,7 +35,7 @@ Configuring data resources, creating mappings to target schemata and exporting t
 Besides you can ...
   * explore the [[graph data model|Glossary#graph-data-model]] of your imported and transformed data
   
-Batch-processing large amounts of data can be done with the *[Task Processing Unit](https://github.com/dswarm/task-processing-unit-for-dswarm)* for d:swarm (TPU). This part of the d:swarm data management platform was initially developed by [UB Dortmund](https://www.ub.uni-dortmund.de/). You have the choice between two options - the *Streaming* and the *Data Hub* variant - when processing data with d:swarm via the TPU.
+Batch-processing large amounts of data can be done with the *[Task Processing Unit](https://github.com/dswarm/task-processing-unit-for-dswarm)* for d:swarm (TPU). This part of the d:swarm data management platform was initially developed by [UB Dortmund](https://www.ub.uni-dortmund.de/). You have the choice between two options - the [*Streaming*](https://github.com/dswarm/dswarm-documentation/wiki#dswarm-streaming-variant) and the [*Data Hub*](https://github.com/dswarm/dswarm-documentation/wiki#dswarm-data-hub-variant) variant - when processing data with d:swarm via the TPU.
 
 ### d:swarm *Streaming* Variant
 
