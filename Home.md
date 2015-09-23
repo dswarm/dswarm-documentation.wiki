@@ -5,7 +5,8 @@
 
 d:swarm is a **middle ware solution**. It forms the basis of all data management processes in a library or any other (cultural) institution dedicated to the handling of data and metadata. Structurally, d:swarm goes in between **existing data management systems** (e.g. Integrated Library Systems) and **existing front end applications** (e.g. the library catalogue or discovery system).
 
-[[http://www.dswarm.org/wp-content/uploads/2015/04/dswarm-demo_2015-04-14.png]]
+[![dswarm_backoffice_webgui](http://www.dswarm.org/wp-content/uploads/2015/04/dswarm-demo_2015-04-14.png)](http://www.dswarm.org/wp-content/uploads/2015/04/dswarm-demo_2015-04-14.png "d:swarm Back Office webgui")
+
 
 Finally, d:swarm is an **ETL tool with a GUI intended for knowledge workers, e.g., system librarians**. Librarians do not need to write scripts, however can create complex [[transformations|Glossary#transformation]] by Drag and Drop from a [[functions|Glossary#function]] library and configuring them in the [d:swarm Back Office](http://demo.dswarm.org). Following the concept of [community sharing](http://en.wikipedia.org/wiki/Sharing), transformations, [[mappings|Glossary#mapping]] and almost any other entity in d:swarm that could be helpful to others is designed for **reuse**.
 
