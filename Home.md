@@ -27,8 +27,6 @@ With d:swarm in its current state you can ...
  * transform data
  * export data in [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework) or XML (e.g., for feeding [Solr](http://lucene.apache.org/solr/) indices).
 
-![dswarm_workflow](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/dswarm-workflow.png)
-Test
 [[img/dswarm-workflow.png]]
 
 Configuring data resources, creating mappings to target schemata and exporting the transformation result can be done with the [d:swarm Back Office](http://demo.dswarm.org) web application. See our [[user guide|Overview]] for a brief manual of how to utilise the d:swarm Back Office. Example data sets (i.e. small data sets) can directly be processed within the Back Office.
@@ -46,7 +44,6 @@ The d:swarm *Streaming* variant offers fast processing of large amounts of data 
 
 The *Data Hub* variant intends to store all data (versioned) in a [[generic data format|Graph-Data-Model]] (incl. provenance etc.) in the data hub. Archiving and versioning of data is only possible with this processing variant. It is also the basis for [[upcoming functionality | Outlook]] such as deduplication, FRBR-ization and other data quality improvements. Currently, the *Data Hub* variant tackles some scalability issues (see [this blog post](http://www.slub-dresden.de/blog-post-on-challenges-property-graph-handling)). That's why, we do not recommend to utilise it right now for large amounts of data.
 
-<!--- source code for image currently stored by jan -->
 [[img/dswarm-usage-variants.png]]
 
 ## ... and behind the scenes
