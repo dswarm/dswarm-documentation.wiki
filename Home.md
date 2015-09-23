@@ -27,7 +27,7 @@ With d:swarm in its current state you can ...
  * transform data
  * export data in [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework) or XML (e.g., for feeding [Solr](http://lucene.apache.org/solr/) indices).
 
-[[img/dswarm-workflow.png]]
+[![dswarm_workflow](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/dswarm-worflow.png)](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/dswarm-worflow.png "d:swarm workflow")
 
 Configuring data resources, creating mappings to target schemata and exporting the transformation result can be done with the [d:swarm Back Office](http://demo.dswarm.org) web application. See our [[user guide|Overview]] for a brief manual of how to utilise the d:swarm Back Office. Example data sets (i.e. small data sets) can directly be processed within the Back Office.
 
