@@ -18,6 +18,7 @@ Start watching these two ([#1](http://prezi.com/0zh_ypsezu6i/), [#2](http://www.
 
 ## What is d:swarm all about?
 
+<iframe src="https://docs.google.com/presentation/d/1Aa_JM8YjSOF3A4LPm0ZuoFWzu5h-NN7VtygAE0WG97Q/embed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 [D:SWARM - A Modern Data Management Approach for Library Automation](https://docs.google.com/presentation/d/1Aa_JM8YjSOF3A4LPm0ZuoFWzu5h-NN7VtygAE0WG97Q/pub?start=false&loop=false&delayms=60000#slide=id.p) is our latest talk (at ELAG 2015).
 
 ## What can I do with d:swarm today?
