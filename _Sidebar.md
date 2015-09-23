@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Domain Model]]
 * [[Installation and Configuration|home#installation-and-configuration]]
-* [[Roadmap]]
+* [[Outlook]]
 * [[Glossary]]
 
 ### For users
