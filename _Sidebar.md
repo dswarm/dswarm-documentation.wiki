@@ -33,7 +33,10 @@
   * [[Update the System|Server-Install#update-the-system]]
   * [[Checklist on Errors|Server-Install#checklist-on-errors]]
   * [[d:swarm Configuration|dswarm Configuration]]
-* [[D:SWARM Use Case at SLUB Dresden]]
+* Maintenance
+  * [[Maintenance Endpoints]]
+* Use Cases
+  * [[D:SWARM Use Case at SLUB Dresden]]
 
 ### For developers
 * Developer-Install
