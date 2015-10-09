@@ -25,9 +25,11 @@
   * [[Give Feedback to the Developers]]
 
 ### For advanced users
+* misc
+  * [[Filters]]
 * [[Graph Data Model]]
-    * [[Graph Exploration]]
-    * [[Cypher Cheat Sheet]]
+  * [[Graph Exploration]]
+  * [[Cypher Cheat Sheet]]
 * Server-Installation (Productive Environment)
   * [[Installation|Server-Install#Initial-Installation]]
   * [[Update the System|Server-Install#update-the-system]]
