@@ -1,4 +1,4 @@
-At [SLUB Dresden](http://www.slub-dresden.de), the *Streaming variant* of d:swarm is used for normalising data retrieved from various sources before feeding it into to a [Solr](http://lucene.apache.org/solr/) search index. Clients such as the new [SLUB Katalog (beta)](http://katalogbeta.slub-dresden.de/) can request data from Solr and present it to library users.
+At [SLUB Dresden](http://www.slub-dresden.de), the [*Streaming variant*](https://github.com/dswarm/dswarm-documentation/wiki#dswarm-streaming-variant) of d:swarm is used for normalising data retrieved from various sources before feeding it into to a [Solr](http://lucene.apache.org/solr/) search index. Clients such as the new [SLUB Katalog (beta)](http://katalogbeta.slub-dresden.de/) can request data from Solr and present it to library users.
 
 [[img/use-case-slub.png]]
 
