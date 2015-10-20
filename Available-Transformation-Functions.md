@@ -548,6 +548,16 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>value that should be emitted, if this condition has been matched.</td>
 <td></td>
 </tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td rowspan="2">setreplace</td>
+<td rowspan="2">Replaces strings based on a replacement table.</td>
+<td>lookupString</td>
+<td>A map or uploaded file that contains key/value pairs.</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
