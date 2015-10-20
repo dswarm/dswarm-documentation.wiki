@@ -358,6 +358,26 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>Error string that should be written as value, if the JSON parsing fails for some reason.</td>
 <td></td>
 </tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td rowspan="3">collect</td>
+<td rowspan="3">Collects all received values and concatenates them on record end. Useful for values of a field that occurs multiple times in a record.</td>
+<td>delimiter</td>
+<td>delimiter used to separate concatenated values</td>
+<td></td>
+</tr>
+<tr>
+<td>prefix</td>
+<td>prefix string</td>
+<td></td>
+</tr>
+<tr>
+<td>postfix</td>
+<td>postfix string</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
