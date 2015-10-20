@@ -423,6 +423,46 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>Error string that should be written as value, if the input string is not a valid value for the value type (e.g. not an URI if it's a RESOURCE).</td>
 <td></td>
 </tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td rowspan="7">sqlmap</td>
+<td rowspan="7">Performs a SQL lookup for a given key with a given SQL query.</td>
+<td>databaseType</td>
+<td>default = mysql</td>
+<td></td>
+</tr>
+<tr>
+<td>host</td>
+<td>the host of the database, e.g., localhost (default = localhost)</td>
+<td></td>
+</tr>
+<tr>
+<td>port</td>
+<td>the port of the database, e.g., 3306 (default = 3306)</td>
+<td></td>
+</tr>
+<tr>
+<td>database</td>
+<td>the name of the database</td>
+<td></td>
+</tr>
+<tr>
+<td>login</td>
+<td>the username that should be utilised to connect to the database</td>
+<td></td>
+</tr>
+<tr>
+<td>password</td>
+<td>the password that should be utilised to connect to the database</td>
+<td></td>
+</tr>
+<tr>
+<td>query</td>
+<td>the prepared SQL statement that should be utilised to retrieve the value for a given key, e.g. 'SELECT value FROM mytable WHERE key = ?'</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
