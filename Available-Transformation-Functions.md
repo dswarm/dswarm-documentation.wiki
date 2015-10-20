@@ -378,6 +378,16 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>postfix string</td>
 <td></td>
 </tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td>numfilter</td>
+<td>Extract data based on matching a numeric filter. Syntax is &quot;&gt;&quot; for greater then, &quot;&lt;&quot; for less then, &quot;==&quot; for equals, &quot;&gt;=&quot; for greater then or equals and &quot;&lt;=&quot; for less then or equals. Note: all &#39;&lt;&#39; and &#39;&gt;&#39; signs should be encoded in attributes, like &#39;&amp;lt;&#39; and &#39;&amp;gt;&#39;.</td>
+<td>expression</td>
+<td>numeric filter expression</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
