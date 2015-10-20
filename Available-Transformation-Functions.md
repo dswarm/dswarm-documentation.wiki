@@ -483,6 +483,26 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>A template how the different values should be combined in a string.</td>
 <td></td>
 </tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td rowspan="3">dateformat</td>
+<td rowspan="3">Format a date in a specific format. Note: language code needs to be lowercase.</td>
+<td>inputformat</td>
+<td>Syntax corresponds to Java Date Format, default is dd.MM.yyyy</td>
+<td></td>
+</tr>
+<tr>
+<td>outputformat</td>
+<td>Syntax corresponds to Java Date Format, default is LONG</td>
+<td></td>
+</tr>
+<tr>
+<td>language</td>
+<td>2-letter language code (lowercase!)</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
