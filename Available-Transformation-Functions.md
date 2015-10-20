@@ -503,6 +503,21 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>2-letter language code (lowercase!)</td>
 <td></td>
 </tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td rowspan="2">lookup</td>
+<td rowspan="2">Performs a table lookup.</td>
+<td>lookupString</td>
+<td>A map or uploaded file that contains key/value pairs.</td>
+<td></td>
+</tr>
+<tr>
+<td>default</td>
+<td>Value used if no corresponding key is found.</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
