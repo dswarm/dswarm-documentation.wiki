@@ -464,10 +464,23 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td></td>
 </tr>
 <tr>
+<td colspan="5"></td>
+</tr>
+<tr>
 <td>choose</td>
 <td>Collects all received values and emits the most preferred one on record end.</td>
 <td>no parameter</td>
 <td></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td>combine</td>
+<td>Collects all received values and combine them.</td>
+<td>value</td>
+<td>A template how the different values should be combined in a string.</td>
 <td></td>
 </tr>
 </tbody>
