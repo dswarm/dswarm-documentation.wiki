@@ -343,6 +343,21 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>Error string that should be written as value, if the HTTP API request fails for some reason.</td>
 <td></td>
 </tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td rowspan="2">parse-json</td>
+<td rowspan="2">Parses the input value with help of the given JSONPath.</td>
+<td>jsonPath</td>
+<td>The JSONPath to extract values from the given input JSON value. Note: the JSONPath must conform <a href="http://goessner.net/articles/JsonPath/">http://goessner.net/articles/JsonPath/</a>.</td>
+<td></td>
+</tr>
+<tr>
+<td>errorString</td>
+<td>Error string that should be written as value, if the JSON parsing fails for some reason.</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
