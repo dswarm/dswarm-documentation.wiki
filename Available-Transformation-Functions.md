@@ -388,6 +388,26 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>numeric filter expression</td>
 <td></td>
 </tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td rowspan="3">issn</td>
+<td rowspan="3">ISSN conversion and verification.</td>
+<td>format</td>
+<td>Formats/normalizes the given ISSN with a hyphen after the 4th digit (+ upper-cases the last character)</td>
+<td></td>
+</tr>
+<tr>
+<td>check</td>
+<td>Check the given ISSN with help of the checksum character at the end of the ISSN (default = true)</td>
+<td></td>
+</tr>
+<tr>
+<td>errorString</td>
+<td>Error string that should be written as value, if the input string is not a valid ISSN</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
