@@ -34,7 +34,7 @@ a request to this endpoint will return the new project (incl. the copied mapping
 ### Copy Mapping Set to New Project (that follow a similar schema)
 
 * i.e. it must be possible to map all attribute paths from one schema onto the other schemas attribute paths
-* e.g. mapping from a project, where the input data model follows the OAI-PMH+MARCXML schema, shall be migrated to a new project, where the input data model follows the MARC schema
+* e.g. mapping from a project, where the input data model follows the OAI-PMH+MARCXML schema, shall be migrated to a new project, where the input data model follows the MARCXML schema
 
 __process__:
 - input: (existing) input data model (incl. a schema that is similar to that one of the input data model of the reference project) + (existing) project (where the mappings and the output data model should be taken from)
