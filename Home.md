@@ -82,6 +82,7 @@ You like to contribute? Awesome!
 * [@dswarm at Twitter](https://twitter.com/dswarm)
 * [D:SWARM at Google+](https://plus.google.com/u/0/b/113858333420496787463/113858333420496787463/posts)
 * [team contact](mailto:team@dswarm.org)
+* [D:SWARM at Gitter](https://gitter.im/dswarm/dswarm)
 
 ## License
 
