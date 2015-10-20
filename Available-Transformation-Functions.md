@@ -308,6 +308,26 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>Value used if no corresponding key is found.</td>
 <td></td>
 </tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td rowspan="3">dewey</td>
+<td rowspan="3">Dewey conversion and verification.</td>
+<td>precision</td>
+<td>A decimal number (represented in string format) showing the desired precision of the returned number; i.e. 100 to round to nearest hundred, 10 to round to nearest ten, 0.1 to round to nearest tenth, etc.</td>
+<td></td>
+</tr>
+<tr>
+<td>addLeadingZeros</td>
+<td>Add leading zeros to a Dewey number (if not present).</td>
+<td></td>
+</tr>
+<tr>
+<td>errorString</td>
+<td>Error string that should be written as value, if the input string is not a valid Dewey number.</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
