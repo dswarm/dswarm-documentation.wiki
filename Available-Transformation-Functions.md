@@ -463,6 +463,13 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>the prepared SQL statement that should be utilised to retrieve the value for a given key, e.g. 'SELECT value FROM mytable WHERE key = ?'</td>
 <td></td>
 </tr>
+<tr>
+<td>choose</td>
+<td>Collects all received values and emits the most preferred one on record end.</td>
+<td>no parameter</td>
+<td></td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
