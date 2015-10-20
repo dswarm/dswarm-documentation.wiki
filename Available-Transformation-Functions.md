@@ -408,6 +408,21 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>Error string that should be written as value, if the input string is not a valid ISSN</td>
 <td></td>
 </tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td rowspan="2">convert-value</td>
+<td rowspan="2">Convert a value to a certain value type, e.g., RESOURCE, LITERAL or BNODE.</td>
+<td>format</td>
+<td>One of RESOURCE (value will be interpreted as resource URI), LITERAL (string literal) or BNODE (value will be interpreted as bnode identifier).</td>
+<td></td>
+</tr>
+<tr>
+<td>errorString</td>
+<td>Error string that should be written as value, if the input string is not a valid value for the value type (e.g. not an URI if it's a RESOURCE).</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
