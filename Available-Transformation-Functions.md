@@ -558,6 +558,26 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>A map or uploaded file that contains key/value pairs.</td>
 <td></td>
 </tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td rowspan="3">timestamp</td>
+<td rowspan="3">Current timestamp/time.</td>
+<td>format</td>
+<td>Syntax corresponds to Java Date Format (e.g. yyyy-MM-dd HH:mm), default is unix timestamp</td>
+<td></td>
+</tr>
+<tr>
+<td>timezone</td>
+<td>Default timezone is UTC, allowed example is Europe/Berlin</td>
+<td></td>
+</tr>
+<tr>
+<td>language</td>
+<td>2-letter language code (lowercase!)</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
