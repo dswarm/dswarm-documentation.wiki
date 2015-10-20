@@ -6,7 +6,7 @@ __Note:__ d:swarm uses functions of the Metafacture framework for data transform
 <th>Function</th>
 <th>Description</th>
 <th>Parameter</th>
-<th> Explanation</th>
+<th>Explanation</th>
 <th>Example</th>
 </tr>
 </thead>
@@ -108,7 +108,7 @@ __Note:__ d:swarm uses functions of the Metafacture framework for data transform
 <th>Function</th>
 <th>Description</th>
 <th>Parameter</th>
-<th> Explanation</th>
+<th>Explanation</th>
 <th>Example</th>
 </tr>
 </thead>
@@ -190,7 +190,7 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <th>Function</th>
 <th>Description</th>
 <th>Parameter</th>
-<th> Explanation</th>
+<th>Explanation</th>
 <th>Example</th>
 </tr>
 </thead>
@@ -291,6 +291,21 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>Transforms all characters not allowed in a URL into URL-compatible characters.</td>
 <td>no parameter</td>
 <td></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="5"></td>
+</tr>
+<tr>
+<td rowspan="2">regexlookup</td>
+<td rowspan="2">Performs a table lookup where keys may be regexes.</td>
+<td>lookupString</td>
+<td>A map or uploaded file that contains key/value pairs.</td>
+<td></td>
+</tr>
+<tr>
+<td>default</td>
+<td>Value used if no corresponding key is found.</td>
 <td></td>
 </tr>
 </tbody>
