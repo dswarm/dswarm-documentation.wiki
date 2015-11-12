@@ -54,7 +54,7 @@ engine.dswarm.api=http://localhost/dmp/
 
 ## Statistics ##
 
-Processing all data sources takes XX seconds for XX records (containing XX statements at total) on a 8-cores, 64 GB RAM Linux (Ubuntu 12.04, 64-Bit) machine using 32GB RAM for the TPU and 24GB RAM for the d:swarm backend.
+Processing Ebook Library data sources for example takes about 580 seconds for 255.365 records (containing 9.683.470 statements at total) on a 8-cores, 64 GB RAM Linux (Ubuntu 12.04, 64-Bit) machine using 32GB RAM for the TPU and 24GB RAM for the d:swarm backend.
 Further hardware facts: 
 * HD with SSD cache (but no SSD disk), 500GB, extra partition for all data and logs
 * up to 4,5 GHz used
