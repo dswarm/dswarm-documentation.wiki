@@ -41,9 +41,9 @@ lookout for the correct path (/home/user)
 ```
 cd /home/user
 
-git clone --depth 1 --branch builds/unstable git@github.com:dswarm/dswarm.git
-git clone --depth 1 --branch master git@github.com:dswarm/dswarm-graph-neo4j.git
-git clone --depth 1 --branch builds/unstable git@github.com:dswarm/dswarm-backoffice-web.git
+git clone --branch builds/unstable git@github.com:dswarm/dswarm.git
+git clone --branch master git@github.com:dswarm/dswarm-graph-neo4j.git
+git clone --branch builds/unstable git@github.com:dswarm/dswarm-backoffice-web.git
 
 ```
 
