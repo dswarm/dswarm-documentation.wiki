@@ -170,6 +170,12 @@ dbms.security.auth_enabled=false
 org.neo4j.server.thirdparty_jaxrs_classes=org.dswarm.graph.resources=/graph
 ```
 
+- (optional) specify IP address
+
+```
+org.neo4j.server.webserver.address=0.0.0.0
+```
+
 edit `/etc/neo4j/neo4j-wrapper.conf` and:
 
 - insert an additional parameter (if your server is x64)
