@@ -343,9 +343,9 @@ mv dswarm-graph-neo4j/target/graph-1.2-jar-with-dependencies.jar dswarm-graph-ne
 
 ```
 pushd dswarm
-mvn -U -DskipTests clean install
+mvn -U -DskipTests clean install -Dconfig.file=/path/to/dswarm.conf
 pushd controller
-mvn -U -DskipTests war:war
+mvn -U -DskipTests war:war -Dconfig.file=/path/to/dswarm.conf
 popd; popd
 mv dswarm/controller/target/dswarm-controller-0.1-SNAPSHOT.war dmp.war
 ```
