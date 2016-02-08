@@ -220,9 +220,11 @@ mv dswarm-graph-neo4j/target/graph-1.2-jar-with-dependencies.jar dswarm-graph-ne
 
 ```
 pushd dswarm
-mvn -U -DskipTests clean install
+mvn -U -DskipTests clean install -Dconfig.file=/path/to/dswarm.conf
 popd
 ```
+
+**note**: Please specify the path to your custom d:swarm config, if it is not located at the root directory of the d:swarm backend repository. Otherwise, you can run the maven task with argument ```-Pdswarm-conf``` (which looks at the root directory of the d:swarm backend repository for a d:swarm config named *dswarm.conf*)
 
 ### **15**. build frontend
 
