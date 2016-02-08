@@ -320,7 +320,7 @@ By default, the Neo4j Server is bundled with a Web server that binds to host loc
 
 ### **12**. configure d:swarm
 
-Follow the instructions in [[d:swarm Configuration|dswarm Configuration]] and make sure Tomcat has read access to the configuration file and the tmp folder if you specified one (see also hints at the bottom of this page):
+Follow the instructions in [[d:swarm Configuration|dswarm Configuration]] to create a custom d:swarm config file. Make sure Tomcat has read access to the configuration file and to the tmp folder, if you've specified one (see also hints at the bottom of this page):
 
 ```
 su
@@ -349,6 +349,8 @@ mvn -U -DskipTests war:war -Dconfig.file=/path/to/dswarm.conf
 popd; popd
 mv dswarm/controller/target/dswarm-controller-0.1-SNAPSHOT.war dmp.war
 ```
+
+**note**: Please specify the path to your custom d:swarm config, if it is not located at the root directory of the d:swarm backend repository. Otherwise, you can run the maven task with argument ```-Pdswarm-conf``` (which looks at the root directory of the d:swarm backend repository for a d:swarm config named *dswarm.conf*)
 
 ### **15**. build frontend
 
