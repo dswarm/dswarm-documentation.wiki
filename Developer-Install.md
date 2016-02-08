@@ -244,6 +244,8 @@ rsync --delete --verbose --recursive yo/dist/ yo/publish
 popd
 ```
 
+**note**: ```npm install``` may needs to be executed as root
+
 * * *
 
 **These steps require root level access**
