@@ -326,7 +326,7 @@ By default, the Neo4j Server is bundled with a Web server that binds to host loc
 
 ### **12**. configure d:swarm
 
-Follow the instructions in [[d:swarm Configuration|dswarm Configuration]] to create a custom d:swarm config file. Make sure Tomcat has read access to the configuration file and to the tmp folder, if you've specified one (see also hints at the bottom of this page):
+Follow the instructions in [[d:swarm Configuration|dswarm Configuration]] to create a custom d:swarm config file. Make sure that [you've added a reference to your d:swarm config file in the *Context* section of *context.xml* configuration of Tomcat](https://github.com/dswarm/dswarm-documentation/wiki/dswarm-Configuration#notes-for-tomcat). Furthermore, make sure that the user that runs your Tomcat server (e.g. *tomcat7*) has read access to the d:swarm config file and read and write access to the folders that are configured in the *paths* section of your d:swarm config. You can do this, for example, by changing the owner of these folders to the user that runs your Tomcat server:
 
 ```
 su
