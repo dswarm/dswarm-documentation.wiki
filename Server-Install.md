@@ -201,6 +201,8 @@ mv /usr/share/nginx/{html,-old}
 ln -s /home/user/dswarm-backoffice-web/yo/publish /usr/share/nginx/html
 ```
 
+**note**: currently, when nginx package will be updated, then this symbolic link will be overwritten by the nginx defaults, i.e., after an nginx package update you need to set this symbolic link again to your compiled d:swarm backoffice ui directory
+
 ### **10**. setup tomcat
 
 open /etc/tomcat7/server.xml at line 33 and add a `driverManagerProtection="false"` so that the line reads
@@ -459,4 +461,6 @@ Now that you know which component does not run, go through
 * Are do the folders that you've configured in the *paths* section of your d:swarm config existent and are they accessible (read + write) for the user that runs your Tomcat server?
   * If you specified a root path folder in the config, make sure it contains a *tmp/resources* and *log* folder (if you've not specified other folders in the *paths* section of your d:swarm config)
 * Did you set the maximum file-size for uploads (see [[Step 9|Server-Install#9--setup-nginx]]) to a sufficient value for your scenario? 
+* Did you set the server proxy timeout (see [[Step 9|Server-Install#9--setup-nginx]]) to a sufficient value for your scenario?
 * In order to access the D:SWARM Graph Extension (e.g. .../graph/gdm/ping) you may have to allow access from other than localhost (see step [[Setup Data Hub|Server-Install#11-setup-data-hub-neo4j]]). 
+* if nginx package was updated, then (probably) the nginx webserver root was overwritten as well, i.e., you need to set the symbolic link to your d:swarm backoffice ui directory again (see [[Step 9|Server-Install#9--setup-nginx]])
