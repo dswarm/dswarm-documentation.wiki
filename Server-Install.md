@@ -424,6 +424,49 @@ Check `python reset-dbs.py --help` for additional information.
 ## Install Task Processing Unit (TPU)
 The Task Processing Unit (TPU) allows for processing larger amounts of data with mappings that were created via the d:swarm Back Office. Please have a look at the [TPU documentation](https://github.com/dswarm/task-processing-unit-for-dswarm) for further details on its usage and install instructions.
 
+## (Optional) Install local Swagger UI
+
+.. to easily explore the d:swarm backend HTTP API.
+
+**1.** Go to the root directory of your d:swarm backend repository
+```
+cd /home/user/dswarm
+```
+
+**2.** Fetch submodules of this repository
+```
+git submodule update --init --recursive
+```
+(this command fetches a copy of the [Swagger UI](https://github.com/swagger-api/swagger-ui), which is linked as sub module from the backend controller)
+
+**3.** Edit `/etc/nginx/sites-available/default` and add this just below the `location /` block
+```
+location /dmp/api-docs {
+                  client_max_body_size 100M;
+                  proxy_pass http://127.0.0.1:8087$uri$is_args$args;
+          }
+``` 
+to forward the Swagger description of the d:swarm backend HTTP API and
+```
+location /docs {
+                  alias 
+[INSERT_HERE_THE_ROOT_DIRECTORY_OF_YOUR_DSWARM_BACKEND_REPOSITORY]/controller/src/docs/ui/dist;
+          }
+```
+to point to the local Swagger UI installation.
+
+**note**: you need to insert the correct path to the d:swarm backend repository (e.g. `/home/user/dswarm`)
+
+**4.** Edit `/home/user/dswarm/controller/src/docs/ui/dist/index.html` line 31 to insert the URL of your local d:swarm backend HTTP API Swagger description:
+```
+     url = "http://localhost:/dmp/api-docs/"
+```
+
+Now you should be able to open and explore the d:swarm backend HTTP API via
+```
+http://localhost/docs
+```
+
 ## Update the System
 
 ### **1**. update repository contents
