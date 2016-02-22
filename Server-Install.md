@@ -443,7 +443,7 @@ git submodule update --init --recursive
 ```
 location /dmp/api-docs {
                   client_max_body_size 100M;
-                  proxy_pass http://127.0.0.1:8087$uri$is_args$args;
+                  proxy_pass http://127.0.0.1:8080$uri$is_args$args;
           }
 ``` 
 to forward the Swagger description of the d:swarm backend HTTP API and
