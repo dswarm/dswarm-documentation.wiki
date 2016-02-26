@@ -23,7 +23,7 @@ Start watching these two ([#1](http://prezi.com/0zh_ypsezu6i/), [#2](http://www.
 ## What can I do with d:swarm today?
 
 With d:swarm in its current state you can ...
- * import and configure (example) CSV and XML [[data resources|Glossary#data-resource]] for further processing
+ * import and configure (example) CSV, XML and JSON [[data resources|Glossary#data-resource]] for further processing
  * create [[projects|Glossary#project]], define [[mappings|Glossary#mapping]], [[transformations|Glossary#transformation]] and [[filters|Glossary#filter]]
  * transform data
  * export data in [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework) or XML (e.g., for feeding [Solr](http://lucene.apache.org/solr/) indices).
@@ -43,7 +43,7 @@ The d:swarm *Streaming* variant offers fast processing of large amounts of data 
 
 ### d:swarm *Data Hub* Variant
 
-The *Data Hub* variant intends to store all data (versioned) in a [[generic data format|Graph-Data-Model]] (incl. provenance etc.) in the data hub. Archiving and versioning of data is only possible with this processing variant. It is also the basis for [[upcoming functionality | Outlook]] such as deduplication, FRBR-ization and other data quality improvements. Currently, the *Data Hub* variant tackles some scalability issues. That's why, we do not recommend to utilise it right now for large amounts of data.
+The *Data Hub* variant intends to store all data (versioned) in a [[generic data format|Graph-Data-Model]] (incl. provenance etc.) in the data hub. Archiving and versioning of data is only possible with this processing variant. It could also form the basis for [[upcoming functionality | Outlook]] such as deduplication, FRBR-ization and other data quality improvements. Currently, the *Data Hub* variant tackles some scalability issues. That's why, we do not recommend to utilise it right now for large amounts of data.
 
 [[img/dswarm-usage-variants.png]]
 
