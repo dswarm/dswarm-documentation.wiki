@@ -79,14 +79,14 @@ apt-get install --no-install-recommends --yes mysql-server curl
 
 ### **7**. install Neo4j
 
-currently, we rely on Neo4j version 2.2.0
+currently, we rely on Neo4j version 2.3.2
 
 ```
 su
 wget -O - http://debian.neo4j.org/neotechnology.gpg.key | apt-key add -
 echo 'deb http://debian.neo4j.org/repo stable/' > /etc/apt/sources.list.d/neo4j.list
 apt-get update
-apt-get install --no-install-recommends --yes neo4j=2.2.0
+apt-get install --no-install-recommends --yes neo4j=2.3.2
 ```
 
 You can open the Neo4j Browser at `http://localhost:7474/browser/` to check that the correct version has been installed.
@@ -102,7 +102,7 @@ and add the following lines to this file.
 
 ```
 Package: neo4j
-Pin: version 2.2.0
+Pin: version 2.3.2
 Pin-Priority: 1000
 ```
 
@@ -153,7 +153,7 @@ edit `/etc/neo4j/neo4j.properties` and:
 
 ```
 dbms.pagecache.memory=8g
-cache_type=weak
+keep_logical_logs=false
 ```
 
 edit `/etc/neo4j/neo4j-server.properties` and 
