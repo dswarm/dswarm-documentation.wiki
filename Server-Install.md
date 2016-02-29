@@ -100,14 +100,14 @@ apt-get install --no-install-recommends --yes mysql-server nginx curl
 
 ### **5**. install Data Hub (Neo4j)
 
-currently, we rely on Neo4j version 2.2.2
+currently, we rely on Neo4j version 2.3.2
 
 ```
 su
 wget -O - http://debian.neo4j.org/neotechnology.gpg.key | apt-key add -
 echo 'deb http://debian.neo4j.org/repo stable/' > /etc/apt/sources.list.d/neo4j.list
 apt-get update
-apt-get install --no-install-recommends --yes neo4j=2.2.2
+apt-get install --no-install-recommends --yes neo4j=2.3.2
 ```
 
 You can open the Neo4j Browser at `http://localhost:7474/browser/` to check that the correct version has been installed.
@@ -123,7 +123,7 @@ and add the following lines to this file.
 
 ```
 Package: neo4j
-Pin: version 2.2.2
+Pin: version 2.3.2
 Pin-Priority: 1000
 ```
 
@@ -254,7 +254,7 @@ edit `/etc/neo4j/neo4j.properties` and:
 
 ```
 dbms.pagecache.memory=8g
-cache_type=weak
+keep_logical_logs=false
 ```
 
 edit `/etc/neo4j/neo4j-server.properties` and:
@@ -304,12 +304,6 @@ wrapper.java.initmemory=512
 wrapper.java.maxmemory=8192
 ```
 
-edit `/etc/neo4j/logging.properties` and change line 54 to be
-
-```
-java.util.logging.FileHandler.pattern=/data/neo4j/log/neo4j.%u.%g.log
-```
-
 then, create a symlink from the previous log location to the external partition
 
 ```
@@ -342,7 +336,7 @@ chown -R tomcat7:tomcat7 /path/to/your-folder-in-paths-section-of-dswarm-config
 pushd dswarm-graph-neo4j
 mvn -U -PRELEASE -DskipTests clean package
 popd
-mv dswarm-graph-neo4j/target/graph-1.2-jar-with-dependencies.jar dswarm-graph-neo4j.jar
+mv dswarm-graph-neo4j/target/graph-1.3-jar-with-dependencies.jar dswarm-graph-neo4j.jar
 ```
 
 
