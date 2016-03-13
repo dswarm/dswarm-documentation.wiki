@@ -1,4 +1,4 @@
-The d:swarm Neo4j unmanaged extensions runs on server side of a Neo4j graph database. Please follow the steps in the [README](https://github.com/dswarm/dswarm-graph-neo4j/blob/master/README.md) to set it up on your server. The code of the d:swarm Neo4j unmanaged extension can be found in the [dswarm-graph-neo4j](https://github.com/dswarm/dswarm-graph-neo4j) repository.
+The d:swarm Neo4j unmanaged extension runs on server side of a Neo4j graph database. Please follow the steps in the [README](https://github.com/dswarm/dswarm-graph-neo4j/blob/master/README.md) to set it up on your server. The code of the d:swarm Neo4j unmanaged extension can be found in the [dswarm-graph-neo4j](https://github.com/dswarm/dswarm-graph-neo4j) repository.
 
 ## HTTP API Endpoints of the d:swarm Neo4j Unmanaged Extension
 
