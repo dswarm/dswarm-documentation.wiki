@@ -39,3 +39,9 @@ __note__: links go to localhost and datamodel 4 is expected to exist
  * return the data model with the URI ````http://data.slub-dresden.de/datamodel/4/data```` as RDF (serialized as RDF/XML)
 
         curl -H "Accept:application/rdf+xml" http://localhost:7474/graph/rdf/export?&data_model_uri=http://data.slub-dresden.de/datamodel/4/data
+
+## See also
+
+* [[Graph Data Model|Graph-Data-Model]]
+* [[Graph Exploration|Graph-Exploration]]
+* [[Cypher Cheat Sheet|Cypher-Cheat-Sheet]]
