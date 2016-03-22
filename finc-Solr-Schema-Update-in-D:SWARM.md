@@ -20,7 +20,7 @@
           org.dswarm.converter.schema.test.BuildInitInternalSchemaScriptTest#buildScript()
   2. run this test in debug mode (!) and set a breakpoint at the last line of this test method (i.e. `CmdUtil.runCommand(sb.toString(), output);` (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/java/org/dswarm/converter/schema/test/BuildInitInternalSchemaScriptTest.java#L134)); because the file writing in this test seems to be broken right now)
     1. note: test execution may take a while (so don't worry)
-    2. when the test interrupts at the describe breakpoint, then stop this test (this will save the state in the metadata repository)
+    2. when the test interrupts at the described breakpoint, then stop this test (this will save the state in the metadata repository)
     3. dump the metadata repository state into the [init metadata repository script](https://github.com/dswarm/dswarm/blob/builds/unstable/persistence/src/main/resources/init_internal_schema.sql) with 
 
             mysqldump -u[metadata repository user] -p[metadata repository user password] --no-create-info --no-create-db --skip-triggers --skip-create-options --skip-add-drop-table --skip-lock-tables --skip-add-locks -B [metadata repository database] > [D:SWARM backend repository home dir]/src/main/resources/init_internal_schema.sql
