@@ -77,7 +77,7 @@ You like to contribute? Awesome!
 
 * [[Code Repository Structure]]
 * [[Code Repository Handling]]
-* [Issue Tracker](https://jira.slub-dresden.de/projects/DD/issues/DD-1130?filter=allopenissues) (register [here](https://jira.slub-dresden.de/secure/ContactAdministrators!default.jspa))
+* [Issue Tracker](https://jira.slub-dresden.de/projects/DD/issues) (register [here](https://jira.slub-dresden.de/secure/ContactAdministrators!default.jspa))
 * [Mailing List](https://groups.google.com/forum/#!forum/dswarm)
 * [@dswarm at Twitter](https://twitter.com/dswarm)
 * [D:SWARM at Google+](https://plus.google.com/u/0/b/113858333420496787463/113858333420496787463/posts)
