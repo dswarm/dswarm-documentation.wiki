@@ -39,7 +39,7 @@ Batch-processing large amounts of data can be done with the *[Task Processing Un
 
 ### d:swarm *Streaming* Variant
 
-The d:swarm *Streaming* variant offers fast processing of large amounts of data and is applicable for many scenarios. You can already utilise it today. The *Streaming* variant simply processes the source data into our generic data format when processing the transformations and directly outputs the transformation result (as XML ([RDF will be added on demand](https://jira.slub-dresden.de/browse/DD-1192))). Unlike in the *Data Hub* variant this processing variant do not support versioning/archiving (i.e. the [[data hub|Glossary#data-hub]] is not involved in this processing). See how [[SLUB Dresden employs d:swarm | D:SWARM Use Case at SLUB Dresden]] for transforming and integrating bibliographic data sources.
+The d:swarm *Streaming* variant offers fast processing of large amounts of data and is applicable for many scenarios. You can already utilise it today. The *Streaming* variant simply processes the source data into our generic data format when processing the transformations and directly outputs the transformation result (as XML or various RDF serialization formats). Unlike in the *Data Hub* variant this processing variant do not support versioning/archiving (i.e. the [[data hub|Glossary#data-hub]] is not involved in this processing). See how [[SLUB Dresden employs d:swarm | D:SWARM Use Case at SLUB Dresden]] for transforming and integrating bibliographic data sources.
 
 ### d:swarm *Data Hub* Variant
 
