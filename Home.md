@@ -80,7 +80,7 @@ You like to contribute? Awesome!
 * [Issue Tracker](https://jira.slub-dresden.de/projects/DD/issues) (register [here](https://jira.slub-dresden.de/secure/ContactAdministrators!default.jspa))
 * [Mailing List](https://groups.google.com/forum/#!forum/dswarm)
 * [@dswarm at Twitter](https://twitter.com/dswarm)
-* [D:SWARM at Google+](https://plus.google.com/u/0/b/113858333420496787463/113858333420496787463/posts)
+* [D:SWARM at Google+](https://plus.google.com/+DswarmOrg1)
 * [team contact](mailto:team@dswarm.org)
 * [D:SWARM at Gitter](https://gitter.im/dswarm/dswarm)
 * [D:SWARM at Slack](https://dswarm.slack.com) (drop us a note at team [at] dswarm [dot] org, if you wanna join us there)
