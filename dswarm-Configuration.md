@@ -154,7 +154,7 @@ key  |  unresolved value
 -----|--------
 `dswarm.db.metadata.uri` | `"jdbc:metadata://"${dswarm.db.metadata.host}":"${dswarm.db.metadata.port}"/"${dswarm.db.metadata.schema}"?useUnicode=true&characterEncoding=UTF-8&autoReconnect=true"`
 `dswarm.reporting.elasticsearch.host` | `${dswarm.reporting.elasticsearch.server}":"${dswarm.reporting.elasticsearch.port}`
-`dswarm.api.baseurl` | `"http://"${dswarm.http.host}":"${dswarm.http.port}${dswarm.http.context-path}`
+`dswarm.api.base-url` | `"http://"${dswarm.http.host}":"${dswarm.http.port}${dswarm.http.context-path}`
 `dswarm.paths.logging` | `${dswarm.paths.root}/log`
 `dswarm.paths.tmp` | `${dswarm.paths.root}/tmp`
 
