@@ -3,7 +3,7 @@ For a quick guide to start frontend developing have a look at our [Start Develop
 ## Connecting to Different Backends ###
 
 * The **dswarm.api.base-url** in the dswarm.conf is not interpreted by the frontend
-* To use a backend that is not on localhost you also need to execute the following commands (adapt to your set up) before starting the frontend:
+* To use a backend that is not on localhost you also need to execute the following commands (adapt to your setup) before starting the frontend:
 
 `#!/bin/bash`
 
