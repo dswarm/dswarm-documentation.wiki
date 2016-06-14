@@ -180,28 +180,26 @@ cp -pr /var/lib/mysql/* /data/mysql/
 
 ### **9**.  setup Nginx
 
-edit `/etc/nginx/sites-available/default` and add this just below the `location /` block
+create `/etc/nginx/sites-available/dswarm` and add following block
 
 ```
-location /dmp {
+server {
+    listen [::]:80 default_server;
+    root /var/www/dswarm;
+    location /dmp {
         client_max_body_size 100M;
         proxy_pass http://127.0.0.1:8080$uri$is_args$args;
+    }
 }
 ```
-for very long running processes, add appropriate settings for timeouts such as the `proxy_read_timeout`, see http://nginx.org/en/docs/http/ngx_http_proxy_module.html. You may also need to remove the following lines for current versions of nginx:
-```
-        listen [::]:80 default_server ipv6only=on;
-        root /usr/share/nginx/html;
-```
-move old content root and link the new one. lookout for the correct user path! (the directory will be created later on)
+for very long running processes, add appropriate settings for timeouts such as the `proxy_read_timeout`, see http://nginx.org/en/docs/http/ngx_http_proxy_module.html.
 
 ```
 su
-mv /usr/share/nginx/{html,-old}
-ln -s /home/user/dswarm-backoffice-web/yo/publish /usr/share/nginx/html
+ln -s /etc/nginx/sites-available/dswarm /etc/nginx/sites-enabled/000-dswarm
+mkdir /var/www
+ln -s /home/user/dswarm-backoffice-web/yo/publish /var/www/dswarm
 ```
-
-**note**: currently, when nginx package will be updated, then this symbolic link will be overwritten by the nginx defaults, i.e., after an nginx package update you need to set this symbolic link again to your compiled d:swarm backoffice ui directory
 
 ### **10**. setup tomcat
 
