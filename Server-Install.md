@@ -184,9 +184,55 @@ create `/etc/nginx/sites-available/dswarm` and add the following block
 
 ```
 server {
-    listen [::]:80 default_server;
+    listen 80 default_server;
     root /var/www/dswarm;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
     location /dmp {
+        # Allow OPTIONS without Authorization
+        # This is required for proper CORS preflight support
+        # see http://www.w3.org/TR/cors/#preflight-request ('Exclude user credentials')
+        if ($request_method = OPTIONS) {
+            # return 599;
+            add_header Access-Control-Allow-Origin "http://localhost:9999";
+            add_header Access-Control-Allow-Methods "GET, OPTIONS, HEAD, PUT, POST, DELETE";
+            add_header Access-Control-Allow-Headers "Accept, Authorization, Origin, X-Requested-With, Content-Type";
+            add_header Access-Control-Allow-Credentials "true";
+            add_header Content-Length 0;
+            add_header Content-Type text/plain;
+            return 200;
+        }
+        client_max_body_size 100M;
+        proxy_pass http://127.0.0.1:8080$uri$is_args$args;
+        proxy_read_timeout 600s;
+        proxy_send_timeout 300s;
+    }
+
+    location /neo {
+        auth_basic "Restricted";
+        auth_basic_user_file /data/.htaccess;
+        proxy_pass http://127.0.0.1:7474/browser;
+    }
+
+    location /db/ {
+        proxy_pass http://127.0.0.1:7474/db/;
+    }
+
+    location /dmp/api-docs {
+        client_max_body_size 100M;
+        proxy_pass http://127.0.0.1:8080$uri$is_args$args;
+    }
+
+    location /docs {
+         alias /home/user/git/dswarm/controller/src/docs/ui/dist;
+    }
+
+    error_page 599 = @dmpnoauth;
+
+    location @dmpnoauth {
         client_max_body_size 100M;
         proxy_pass http://127.0.0.1:8080$uri$is_args$args;
     }
