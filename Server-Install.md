@@ -180,7 +180,7 @@ cp -pr /var/lib/mysql/* /data/mysql/
 
 ### **9**.  setup Nginx
 
-create `/etc/nginx/sites-available/dswarm` and add following block
+create `/etc/nginx/sites-available/dswarm` and add the following block
 
 ```
 server {
