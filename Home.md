@@ -1,7 +1,7 @@
 [![dswarm_logo](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/dswarm_logo.png)](http://dswarm.org "d:swarm logo")
 
 ## Introduction
-[d:swarm](http://dswarm.org) is a **data management platform** that can be used for the lossless transformation of data from heterogeneous sources into a flexible ([elastic](http://en.wikipedia.org/wiki/Elasticity_%28data_store%29)) data model. This data model can serve as a single source for providing  [Linked Open Data](http://en.wikipedia.org/wiki/Linked_data) (LOD).
+[d:swarm](http://dswarm.org) is an open-source **data management platform** for knowledge workers. It can be used for lossless transformation of data from heterogeneous sources into a flexible ([elastic](http://en.wikipedia.org/wiki/Elasticity_%28data_store%29)) data model. This data model can serve as a single source for providing  [Linked Open Data](http://en.wikipedia.org/wiki/Linked_data) (LOD).
 
 d:swarm is a **middle ware solution**. It forms the basis of all data management processes in a library or any other (cultural) institution dedicated to the handling of data and metadata. Structurally, d:swarm goes in between **existing data management systems** (e.g. Integrated Library Systems) and **existing front end applications** (e.g. the library catalogue or discovery system).
 
@@ -80,10 +80,10 @@ You like to contribute? Awesome!
 * [Issue Tracker](https://jira.slub-dresden.de/projects/DD/issues) (register [here](https://jira.slub-dresden.de/secure/ContactAdministrators!default.jspa))
 * [Mailing List](https://groups.google.com/forum/#!forum/dswarm)
 * [@dswarm at Twitter](https://twitter.com/dswarm)
-* [D:SWARM at Google+](https://plus.google.com/+DswarmOrg1)
+* [d:swarm at Google+](https://plus.google.com/+DswarmOrg1)
 * [team contact](mailto:team@dswarm.org)
-* [D:SWARM at Gitter](https://gitter.im/dswarm/dswarm)
-* [D:SWARM at Slack](https://dswarm.slack.com) (drop us a note at team [at] dswarm [dot] org, if you wanna join us there)
+* [d:swarm at Gitter](https://gitter.im/dswarm/dswarm)
+* [d:swarm at Slack](https://dswarm.slack.com) (drop us a note at team [at] dswarm [dot] org, if you wanna join us there)
 
 ## License
 
