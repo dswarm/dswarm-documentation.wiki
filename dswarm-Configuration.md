@@ -181,7 +181,7 @@ Place a file named `dswarm.conf` somewhere in your filesystem and put in the fol
     dswarm.db.metadata.password=bar
     EOF
 
-Username and password are used to access the MySQL database (hint: use same as in step `setup MySQL` in [server-install](server-install.md))
+Username and password are used to access the MySQL database (hint: use same as in step `setup MySQL` in [server install](server-install))
 You should not put this file under version control. Name it either `dswarm.conf` or `dmp.conf`, and place it in the root directory (of project `datamanagement-platform`). These files are already ignored by git.
 
 You can start d:swarm the following way
