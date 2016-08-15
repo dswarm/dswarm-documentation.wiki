@@ -246,6 +246,7 @@ ln -s /etc/nginx/sites-available/dswarm /etc/nginx/sites-enabled/000-dswarm
 mkdir /var/www
 ln -s /home/user/dswarm-backoffice-web/yo/publish /var/www/dswarm
 ```
+**note**: replace `user` in `/home/user/...` with the user of your d:swarm installation
 
 ### **10**. setup tomcat
 
