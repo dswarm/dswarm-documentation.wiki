@@ -291,7 +291,7 @@ root   soft    nofile  40000
 root   hard    nofile  40000
 ```
 
-plus add `ulimit -n 40000` into your neo4j service script (under `/etc/init.d', e.g., `/etc/init.d/neo4j-service`) before starting the daemon
+plus add `ulimit -n 40000` into your neo4j service script (under `/etc/init.d`, e.g., `/etc/init.d/neo4j-service`) before starting the daemon
 
 edit `/etc/neo4j/neo4j.properties` and:
 
