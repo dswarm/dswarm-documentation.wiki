@@ -4,7 +4,7 @@ _These are the installation instructions for a *server* and will add some steps 
 
 premise:
 - currently, we've deployed the application only on Ubuntu Linux distributions
-- empty trusty (14.04)
+- empty trusty (14.04) or later
 - three additional partitions (for easier increasing the sizes of the partitions separately):
 -- /data/log, 1-5GB depending on usage
 -- /data/mysql, up to 5GB
