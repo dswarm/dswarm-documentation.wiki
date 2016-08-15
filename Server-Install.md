@@ -250,7 +250,7 @@ ln -s /home/user/dswarm-backoffice-web/yo/publish /var/www/dswarm
 
 ### **10**. setup tomcat
 
-open /etc/tomcat7/server.xml at line 33 and add a `driverManagerProtection="false"` so that the line reads
+open `/etc/tomcat7/server.xml` at line 33 and add a `driverManagerProtection="false"` so that the line reads
 
 ```
 <Listener className="org.apache.catalina.core.JreMemoryLeakPreventionListener" driverManagerProtection="false" />
