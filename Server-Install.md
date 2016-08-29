@@ -64,6 +64,12 @@ You can verify your java version with
 java -version 2>&1 | grep -q "1.8" && echo "OK, Java 8 is available" || echo "Uh oh, Java 8 is not available"
 ```
 
+Add $JAVA_HOME in /etc/environment:
+
+```
+JAVA_HOME="/usr/lib/jvm/java-8-oracle"
+```
+
 Earlier versions of Tomcat (< 7.0.30) do not run with Java 8 albeit being advertised to do so (related to [this bug](https://issues.apache.org/bugzilla/show_bug.cgi?id=53735)).
 Ubuntu 12.04 Precise includes Tomcat in version 7.0.26, which therefore must be updated. If you run precise, execute these steps:
 
@@ -89,6 +95,12 @@ If you run a more recent version, just install tomcat from the official sources:
 ```
 su
 apt-get install tomcat7
+```
+
+If you encounter an install failure, stating $JAVA_HOME not found by tomcat7, than change $JAVA_HOME in /etc/default/tomcat7 and try the installation again:
+
+```
+JAVA_HOME=/usr/lib/jvm/java-8-oracle
 ```
 
 ### **4**. install system packages required for running the software
