@@ -162,7 +162,7 @@ Create a database and a user for d:swarm. To customize the settings, edit `dswar
 
     mysql -uroot -p < dswarm/persistence/src/main/resources/create_database.sql
 
-Then, open `/etc/mysql/my.cnf` and add the following line to the section `[mysqld]` (around line 45)
+Then, open `/etc/mysql/my.cnf` (Ubuntu 14.04) or `/etc/mysql/mysql.conf.d/mysqld.cnf` (Ubuntu 16.04) and add the following line to the section `[mysqld]` (around line 45)
 
 ```
 wait_timeout = 1209600
