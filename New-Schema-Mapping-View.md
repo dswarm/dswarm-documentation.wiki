@@ -40,7 +40,7 @@
 * show all output attribute paths, where **no** mapping directs to (output schema filter)
 * show all input attribute paths, where **no** mapping starts from (input schema filter)
 
-## Attribute Path Selection
+## Attribute Path Selection + Visibility
 
 ### 1st Variant (Basic Behaviour)
 
