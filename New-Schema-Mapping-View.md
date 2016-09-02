@@ -48,3 +48,10 @@
 
 * if an input or output attribute path is selected, then only those mappings will be displayed that make use of them (or their sub paths, if the attribute path is part of a higher level and sub paths exist)
 * the input attribute path srecord > metadata > mrecord > datafield > subfield > value is selected
+
+### 2nd Variant (Alternative)
+
+[![new schema mapping view - attribute path selection - 2nd variant](https://avgl.mybalsamiq.com/mockups/4924977.png?key=8293a3f71e0cd127f2f68b7cf821a016a0408cea)](https://avgl.mybalsamiq.com/mockups/4924977.png?key=8293a3f71e0cd127f2f68b7cf821a016a0408cea "New Schema Mapping View - Attribute Path Selection - 2nd Variant")
+
+* if a mapping is selected, then only those attribute paths are displayed that are utilised by this mapping
+* input attribute path srecord > header > identifer is selected
