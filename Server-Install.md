@@ -256,7 +256,6 @@ for very long running processes, add appropriate settings for timeouts such as t
 su
 ln -s /etc/nginx/sites-available/dswarm /etc/nginx/sites-enabled/000-dswarm
 mkdir /var/www
-ln -s /home/user/dswarm-backoffice-web/yo/publish /var/www/dswarm
 ```
 **note**: replace `user` in `/home/user/...` with the user home directory of your d:swarm installation + you may need to delete the default site (reference) of nginx
 ```
@@ -427,6 +426,12 @@ popd
 ```
 
 **note**: ```npm install``` may needs to be executed as root
+
+set symbolic link to web root directory of the frontend (this step only needs to be done once)
+```
+su
+ln -s /home/user/dswarm-backoffice-web/yo/publish /var/www/dswarm
+```
 
 * * *
 
