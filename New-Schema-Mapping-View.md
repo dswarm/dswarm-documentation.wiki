@@ -15,4 +15,27 @@
 * search and filters should be applicable to mappings (don't display to much information at once!)
 * don't display to many arrows at once (this is only confusing)
 * input and output attribute paths of the mappings should be marked (to illustrate schema coverage)
-* the mapping list in the middle can probably be more present so that only relevant parts of schemata are displayed, when a mapping is selected 
+* the mapping list in the middle can probably be more present so that only relevant parts of schemata are displayed, when a mapping is selected
+
+## Functionality
+
+### Variants
+
+* if you select an input attribute path, then only those mappings are displayed that make use of this attribute path (incl. arrows to the output attribute paths)
+* if you select an output attribute path, then only those mapping are displayed that make use of this attribute path (incl. arrows from the input attribute paths)
+* if you select a particular mapping, then arrows will be displayed to the utilised input and output attribute paths
+* arrows of all visible mappings (**max. 10**) can be displayed as well
+
+### Search & Filters
+
+* search can be applied to
+  * the input schema
+  * the mappings
+  * the output schema
+
+#### Filter Capabilities (Examples)
+
+* show all input attribute paths, where a mapping starts from (input schema filter)
+* show all output attribute paths, where a mapping directs to (output schema filter)
+* show all output attribute paths, where **no** mapping directs to (output schema filter)
+* show all input attribute paths, where **no** mapping starts from (input schema filter)
