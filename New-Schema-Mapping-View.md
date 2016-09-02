@@ -1,10 +1,10 @@
-# Goals
+## Goals
 
 * reduce the amount of information to an absolute minimum, i.e., only display elements that are really necessary to grasp and edit a particular task (e.g. create a mapping from a certain attribute path)
 * it must be possible to check schema coverage
 * search and filters need to be applicable to schemata and mappings
 
-# General Approach
+## General Approach
 
 [![new schema mapping view # general approach](https://avgl.mybalsamiq.com/mockups/4924905.png?key=db43ddb9b5ac685515f635be160eb4105e1f0e38)](https://avgl.mybalsamiq.com/mockups/4924905.png?key=db43ddb9b5ac685515f635be160eb4105e1f0e38 "New Schema Mapping View - General Approach")
 
@@ -17,23 +17,23 @@
 * input and output attribute paths of the mappings should be marked (to illustrate schema coverage)
 * the mapping list in the middle can probably be more present so that only relevant parts of schemata are displayed, when a mapping is selected
 
-## Functionality
+### Functionality
 
-### Variants
+#### Variants
 
 * if you select an input attribute path, then only those mappings are displayed that make use of this attribute path (incl. arrows to the output attribute paths)
 * if you select an output attribute path, then only those mapping are displayed that make use of this attribute path (incl. arrows from the input attribute paths)
 * if you select a particular mapping, then arrows will be displayed to the utilised input and output attribute paths
 * arrows of all visible mappings (**max. 10**) can be displayed as well
 
-### Search & Filters
+#### Search & Filters
 
 * search can be applied to
   * the input schema
   * the mappings
   * the output schema
 
-#### Filter Capabilities (Examples)
+##### Filter Capabilities (Examples)
 
 * show all input attribute paths, where a mapping starts from (input schema filter)
 * show all output attribute paths, where a mapping directs to (output schema filter)
