@@ -6,7 +6,7 @@
 
 ## General Approach
 
-[![new schema mapping view # general approach](https://avgl.mybalsamiq.com/mockups/4924905.png?key=db43ddb9b5ac685515f635be160eb4105e1f0e38)](https://avgl.mybalsamiq.com/mockups/4924905.png?key=db43ddb9b5ac685515f635be160eb4105e1f0e38 "New Schema Mapping View - General Approach")
+[![new schema mapping view - general approach](https://avgl.mybalsamiq.com/mockups/4924905.png?key=db43ddb9b5ac685515f635be160eb4105e1f0e38)](https://avgl.mybalsamiq.com/mockups/4924905.png?key=db43ddb9b5ac685515f635be160eb4105e1f0e38 "New Schema Mapping View - General Approach")
 
 * when creating a mapping you can still draw arrows from the input schema to the output schema
 * only max. 10 mappings should be visible
@@ -39,3 +39,9 @@
 * show all output attribute paths, where a mapping directs to (output schema filter)
 * show all output attribute paths, where **no** mapping directs to (output schema filter)
 * show all input attribute paths, where **no** mapping starts from (input schema filter)
+
+## Input Attribute Path Selection
+
+### 1st Variant (Basic Behaviour)
+
+[![new schema mapping view - input attribute path selection - 1st variant](https://avgl.mybalsamiq.com/mockups/4924962.png?key=43adfb0837fb5f8ddf146faf3e60c6a18b49f2eb)](https://avgl.mybalsamiq.com/mockups/4924962.png?key=43adfb0837fb5f8ddf146faf3e60c6a18b49f2eb "New Schema Mapping View - Input Attribute Path Selection - 1st Variant")
