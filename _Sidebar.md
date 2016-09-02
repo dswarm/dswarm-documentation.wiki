@@ -48,6 +48,7 @@
   * [[d:swarm Configuration|dswarm Configuration]]
 * [[Front end]]
   * [[Backoffice Web GUI Wireframes/Sketches|Backoffice-Web-GUI---Wireframes---Sketches]]
+    * [[New Schema Mapping View|New-Schema-Mapping-View]]
 * [[Back end]]
   * [[Controller]]
     * [[HTTP API discovery]]
