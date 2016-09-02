@@ -40,8 +40,11 @@
 * show all output attribute paths, where **no** mapping directs to (output schema filter)
 * show all input attribute paths, where **no** mapping starts from (input schema filter)
 
-## Input Attribute Path Selection
+## Attribute Path Selection
 
 ### 1st Variant (Basic Behaviour)
 
-[![new schema mapping view - input attribute path selection - 1st variant](https://avgl.mybalsamiq.com/mockups/4924962.png?key=43adfb0837fb5f8ddf146faf3e60c6a18b49f2eb)](https://avgl.mybalsamiq.com/mockups/4924962.png?key=43adfb0837fb5f8ddf146faf3e60c6a18b49f2eb "New Schema Mapping View - Input Attribute Path Selection - 1st Variant")
+[![new schema mapping view - attribute path selection - 1st variant](https://avgl.mybalsamiq.com/mockups/4924962.png?key=43adfb0837fb5f8ddf146faf3e60c6a18b49f2eb)](https://avgl.mybalsamiq.com/mockups/4924962.png?key=43adfb0837fb5f8ddf146faf3e60c6a18b49f2eb "New Schema Mapping View - Attribute Path Selection - 1st Variant")
+
+* if an input or output attribute path is selected, then only those mappings will be displayed that make use of them (or their sub paths, if the attribute path is part of a higher level and sub paths exist)
+* the input attribute path srecord > metadata > mrecord > datafield > subfield > value is selected
