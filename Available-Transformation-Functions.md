@@ -99,20 +99,6 @@ __Note:__ d:swarm uses functions of the Metafacture framework for data transform
 <td>comparison value</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-<!---  ---------------------------  -->
-<table>
-<thead>
-<tr>
-<th>Function</th>
-<th>Description</th>
-<th>Parameter</th>
-<th>Explanation</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody>
 <tr>
 <td rowspan="3">htmlanchor</td>
 <td rowspan="3">Creates an HTML anchor tag with the following pattern (without "+" and spaces):
@@ -181,20 +167,6 @@ Result: &lt;a href="http://www.slub-dresden.de/"&gt;Homepage SLUB Dresden&lt;/a&
 <td>comparison value</td>
 <td></td>
 </tr>
-</tbody>
-</table>
-<!---  ---------------------------  -->
-<table>
-<thead>
-<tr>
-<th>Function</th>
-<th>Description</th>
-<th>Parameter</th>
-<th>Explanation</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody>
 <tr>
 <td rowspan="2">occurence</td>
 <td rowspan="2">Filtering based on occurrence.</p>
