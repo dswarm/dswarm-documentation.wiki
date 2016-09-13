@@ -735,6 +735,21 @@ __Note:__ d:swarm uses functions of the Metafacture framework for data transform
       <td>the second part (alternative)</td>
       <td></td>
     </tr>
+    <tr>
+      <td colspan="5"></td>
+    </tr>
+    <tr>
+      <td rowspan="2">http-api-request</td>
+      <td rowspan="2">HTTP API GET request with the input value as URI. Note: the URI should probably composed in a previous component, i.e., the http-api-request function expects a valid URI. Note: the response needs to be processed in a further component, e.g.,parse-json.</td>
+      <td>acceptType</td>
+      <td>The accept type of the HTTP API request.</td>
+      <td>application/json</td>
+    </tr>
+    <tr>
+      <td>errorString</td>
+      <td>Error string that should be written as value, if the HTTP API request fails for some reason.</td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
