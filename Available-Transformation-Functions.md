@@ -700,6 +700,21 @@ __Note:__ d:swarm uses functions of the Metafacture framework for data transform
       <td>the JDBC driver that should be utilised to connect to the database (default = com.mysql.jdbc.Driver; note: the database driver needs to be part of the classpath of the execution environment)</td>
       <td>com.mysql.jdbc.Driver</td>
     </tr>
+    <tr>
+      <td colspan="5"></td>
+    </tr>
+    <tr>
+      <td rowspan="2">ifelse</td>
+      <td rowspan="2">Allows to choose between two different inputs. If the if-input emits, then the else-input will be ignored (vice versa).</td>
+      <td>if</td>
+      <td>the first part</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>else</td>
+      <td>the second part (alternative)</td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
