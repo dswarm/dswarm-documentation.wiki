@@ -415,6 +415,26 @@ __Note:__ d:swarm uses functions of the Metafacture framework for data transform
       <td colspan="5"></td>
     </tr>
     <tr>
+      <td rowspan="3">multi-collect</td>
+      <td rowspan="3">Collects all received values and concatenates them on record end.</td>
+      <td>delimiter</td>
+      <td>delimiter used to separate concatenated values</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>prefix</td>
+      <td>prefix string</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>postfix</td>
+      <td>postfix string</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td colspan="5"></td>
+    </tr>
+    <tr>
       <td>numfilter</td>
       <td>Extract data based on matching a numeric filter. Syntax
       is "&gt;" for greater then, "&lt;" for less then, "==" for
