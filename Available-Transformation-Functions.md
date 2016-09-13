@@ -700,6 +700,51 @@ __Note:__ d:swarm uses functions of the Metafacture framework for data transform
       <td>the JDBC driver that should be utilised to connect to the database (default = com.mysql.jdbc.Driver; note: the database driver needs to be part of the classpath of the execution environment)</td>
       <td>com.mysql.jdbc.Driver</td>
     </tr>
+    <tr>
+      <td colspan="5"></td>
+    </tr>
+    <tr>
+      <td rowspan="8">sql-db-request</td>
+      <td rowspan="8">Executes a prepared SQL statement to a SQL database for a given key. This function can return multiple values for one key (as opposite to the resultset of the sqlmap function (which is 1, since it's a map)</td>
+      <td>databaseType</td>
+      <td>default = mysql</td>
+      <td>mysql</td>
+    </tr>
+    <tr>
+      <td>host</td>
+      <td>the host of the database (default = localhost)</td>
+      <td>localhost</td>
+    </tr>
+    <tr>
+      <td>port</td>
+      <td>the port of the database (default = 3306)</td>
+      <td>3306</td>
+    </tr>
+    <tr>
+      <td>database</td>
+      <td>the name of the database</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>login</td>
+      <td>the username that should be utilised to connect to the database</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>password</td>
+      <td>the password that should be utilised to connect to the database</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>query</td>
+      <td>the prepared SQL statement that should be utilised to retrieve the value for a given key.</td>
+      <td>SELECT value FROM mytable WHERE key = ?</td>
+    </tr>
+    <tr>
+      <td>driver</td>
+      <td>the JDBC driver that should be utilised to connect to the database (default = com.mysql.jdbc.Driver; note: the database driver needs to be part of the classpath of the execution environment)</td>
+      <td>com.mysql.jdbc.Driver</td>
+    </tr>
   </tbody>
 </table>
 
