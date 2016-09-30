@@ -174,6 +174,13 @@ in the same file, same sections, change `datadir` to `/data/mysql` (around line 
 datadir         = /data/mysql
 ```
 
+add some performance tweaks for innodb for MySQL > 5.5
+
+```
+innodb-read-io-threads=1
+innodb-write-io-threads=1
+```
+
 add this directory to AppArmor
 
 ```
