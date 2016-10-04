@@ -30,6 +30,7 @@
 * [[Graph Data Model]]
   * [[Graph Exploration]]
   * [[Cypher Cheat Sheet]]
+  * [[JSON Flavours]]
 * Server-Installation (Productive Environment)
   * [[Installation|Server-Install#Initial-Installation]]
   * [[Update the System|Server-Install#update-the-system]]
