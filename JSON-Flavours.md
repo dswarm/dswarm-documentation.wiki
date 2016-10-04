@@ -1,3 +1,9 @@
+* [[GDM JSON|JSON-Flavours#gdm-json]]
+* [[GDM Ordered JSON|JSON-Flavours#gdm-ordered-json]]
+* [[GDM FE JSON|JSON-Flavours#gdm-fe-json]]
+* [[GDM Simple JSON|JSON-Flavours#gdm-simple-json]]
+* [[GDM Simple Short JSON|JSON-Flavours#gdm-simple-short-json]]
+* [[Simple JSON|JSON-Flavours#simple-json]]
 
 ## GDM JSON
 
@@ -273,7 +279,7 @@
 ]
 ```
 
-## simple JSON
+## Simple JSON
 
 - no attribute order in entities + no URIs for attribute identifier + no (internal) record identifiers
 - media type = "application/json"
