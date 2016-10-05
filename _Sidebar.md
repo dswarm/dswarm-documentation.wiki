@@ -38,6 +38,8 @@
   * [[d:swarm Configuration|dswarm Configuration]]
 * Maintenance
   * [[Maintenance Endpoints]]
+* HowTos
+  * [[HowTo: Ingest a Data Model with a given, existing Schema|HowTo:-Ingest-a-Data-Model-with-a-given,-existing-Schema]]
 * Use Cases
   * [[D:SWARM Use Case at SLUB Dresden]]
 
