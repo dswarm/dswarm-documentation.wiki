@@ -2,7 +2,7 @@
  1. go to data view in d:swarm back office ui
  2. select a data resource (in the table for "available for configuration")
  3. click "show details"
- 4. copy the data resource identifier ("uuid"; usually start with "Resource-")
+ 4. copy the data resource identifier ("uuid"; usually starts with "Resource-")
  5. fetch the metadata via HTTP API request, e.g.,
 
    ```sh
