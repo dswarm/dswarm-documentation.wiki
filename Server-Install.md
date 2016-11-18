@@ -3,15 +3,15 @@ _These are the installation instructions for a *server* and will add some steps 
 ## Initial Installation
 
 premise:
-- currently, we've deployed the application only on Ubuntu Linux distributions
-- empty trusty (14.04) or later
-- three additional partitions (for easier increasing the sizes of the partitions separately):
--- /data/log, 1-5GB depending on usage
--- /data/mysql, up to 5GB
--- /data/neo4j, up to 20GB
-- let the $HOME of the less privileged user be '/home/user'
-- all commands boxes start as the less privileged user and in their $HOME.
-- Requiring root is explicitly marked (with `su` rather than `sudo ...` ; note that using sudo before each line is not sufficient to yield the same results as with su. Using su may require you to set a password for root if not already done!)
+* currently, we've deployed the application only on Ubuntu Linux distributions
+* empty trusty (14.04) or later
+* three additional partitions (for easier increasing the sizes of the partitions separately):
+  * /data/log, 1-5GB depending on usage
+  * /data/mysql, up to 5GB
+  * /data/neo4j, up to 20GB
+* let the $HOME of the less privileged user be '/home/user'
+* all commands boxes start as the less privileged user and in their $HOME.
+* Requiring root is explicitly marked (with `su` rather than `sudo ...` ; note that using sudo before each line is not sufficient to yield the same results as with su. Using su may require you to set a password for root if not already done!)
 
 _Note: some commands require user input, this is no unattended installation_
 
