@@ -26,7 +26,7 @@ With d:swarm in its current state you can ...
  * import and configure (example) CSV, XML and JSON [[data resources|Glossary#data-resource]] for further processing
  * create [[projects|Glossary#project]], define [[mappings|Glossary#mapping]], [[transformations|Glossary#transformation]] and [[filters|Glossary#filter]]
  * transform data
- * export data in [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework) or XML (e.g., for feeding [Solr](http://lucene.apache.org/solr/) indices).
+ * export data in [[JSON|JSON Flavours]], [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework) or XML (e.g., for feeding [Solr](http://lucene.apache.org/solr/) indices).
 
 [![dswarm_workflow](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/dswarm-worflow.png)](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/img/dswarm-worflow.png "d:swarm workflow")
 
