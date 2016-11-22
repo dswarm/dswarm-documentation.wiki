@@ -735,6 +735,46 @@ __Note:__ d:swarm uses functions of the Metafacture framework for data transform
       <td>the second part (alternative)</td>
       <td></td>
     </tr>
+<tr>
+      <td colspan="5"></td>
+    </tr>
+    <tr>
+      <td>siphash</td>
+      <td>SipHash hashing.</td>
+<td>no parameter</td>
+      <td></td>
+      <td></td>
+    </tr>
+<tr>
+      <td colspan="5"></td>
+    </tr>
+    <tr>
+      <td>base64</td>
+      <td>Base64 hashing.</td>
+<td>no parameter</td>
+      <td></td>
+      <td></td>
+    </tr>
+<tr>
+      <td colspan="5"></td>
+    </tr>
+    <tr>
+      <td>tail</td>
+      <td>Emit all received literals except of the first one.</td>
+<td>no parameter</td>
+      <td></td>
+      <td></td>
+    </tr>
+<tr>
+      <td colspan="5"></td>
+    </tr>
+    <tr>
+      <td>head</td>
+      <td>Emit only the first literal (all others are dropped).</td>
+<td>no parameter</td>
+      <td></td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
