@@ -12,7 +12,7 @@ At the stage of the current release you can model these [ETL processes](http://e
 6. [[Configure filters|Define Filters]] for the [[mapping inputs|Glossary#mapping-input]] to be able to process values selective.
 7. Execute data transformations on the imported sample data while modelling and save the results in a central [[data hub|Glossary#data-hub]] following our generic graph data model.
 8. [[View and explore|Graph Exploration]] the results within the graphical user interface of the graph database.
-9. [[Export all data|Export Data in RDF]] of the central data hub in RDF or XML for further use.
+9. [[Export all data|Export Data in RDF]] of the central data hub in JSON, RDF or XML for further use.
 
 Besides you can use the entities in the [[projects|Glossary#project]], e.g., the mappings, to execute them with larger amounts of data with help of our [task processing unit](https://github.com/dswarm/task-processing-unit-for-dswarm). This is especially recommend to apply mappings onto larger datasets.
 
