@@ -83,7 +83,7 @@ You like to contribute? Awesome!
 * [d:swarm at Google+](https://plus.google.com/+DswarmOrg1)
 * [team contact](mailto:team@dswarm.org)
 * [d:swarm at Gitter](https://gitter.im/dswarm/dswarm)
-* [d:swarm at Slack](https://dswarm.slack.com) (drop us a note at team [at] dswarm [dot] org, if you wanna join us there)
+* [d:swarm at Slack](https://dswarm.slack.com) (you can request an invitation over [here](https://slackinvite.me/to/dswarm))
 
 ## License
 
