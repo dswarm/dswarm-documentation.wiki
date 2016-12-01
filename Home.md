@@ -60,7 +60,7 @@ Knowledge workers, e.g., system librarians, usually interact with the [BackOffic
 
 ## How to get started?
 
-Just go to [http://demo.dswarm.org](http://demo.dswarm.org) and try it out or setup your own local installation and run it from there.
+Just go to [http://demo.dswarm.org](http://demo.dswarm.org) and try it out or follow the [material](http://bit.ly/2gyZV6K) (incl. VM) of our d:swarm workshop at [SWIB16](http://swib.org/swib16/programme.html#abs05). Finally you can also setup your own local installation and run it from there.
 
 ### Installation and Configuration
 
