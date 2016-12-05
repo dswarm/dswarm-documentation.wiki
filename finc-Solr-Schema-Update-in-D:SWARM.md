@@ -6,6 +6,8 @@
 
         [D:SWARM backend repository home dir]/converter/src/test/resources/finc-solr-schema.xml
 
+   1. **note**: you may keep track of fields that have been static before and are now dynamic (e.g. 'format_*'), i.e., d:swarm does only parse fields that are static (since it doesn't know all possible values of a dynamic field)
+
 2. run the unit test at (see [here](https://github.com/dswarm/dswarm/blob/builds/unstable/converter/src/test/java/org/dswarm/converter/schema/test/SolrSchemaParserTest.java#L49))
     
         org.dswarm.converter.schema.test.SolrSchemaParserTest#testFincSolrSchemaCreation()
