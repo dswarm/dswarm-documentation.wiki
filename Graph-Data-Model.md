@@ -8,7 +8,7 @@
   * [[See Also|Graph-Data-Model#see-also]]
 
 # GDM Domain Model
-[![gdm domain model](http://www.gliffy.com/go/publish/image/6315806/L.png)](http://www.gliffy.com/go/publish/image/6315806/L.png "GDM Domain Model")
+[![gdm domain model](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/assets/graph_data_model.png)](https://raw.githubusercontent.com/wiki/dswarm/dswarm-documentation/assets/graph_data_model.png "GDM Domain Model")
 
 A [[graph data model|Glossary#graph-data-model]] consists of a set of [[resources|Glossary#record]]. A resource has an identifier, e.g., an [[URI|Glossary#uri]], and is a bunch of [[statements|Glossary#statement]] that describe this resource. A statement follows the simple sentence structure: subject - predicate - object. Whereby, 
 * a subject can be a reference (by identifier, i.e., URI) to a resource, i.e., it is a resource node, or a [[blank node|Glossary#blank-node]]
